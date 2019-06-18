@@ -77,6 +77,11 @@ commits
   created timestamp
   modified timestamp
 
+commit_groups
+  id 
+  user_id
+  commit_id
+
 # デフォルトのscaffoldのようなもの
 users
   id                bigint(20) unsigned NO   PRI NULL    auto_increment
