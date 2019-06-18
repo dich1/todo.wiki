@@ -1,3 +1,17 @@
+## 画面
+| 論理名 | 物理名 |
+----|---- 
+| コミット | single.html |
+| マイページ | mypage.html |
+| 新規作成 | create.html |
+| 編集 | edit.html |
+| ログイン | login.html |
+| 新しいパスワード発行 | password-reset-complete.html |
+| 登録が完了 | signup-complete.html |
+| 新規登録確認 | signup-confirmation.html |
+| 新規登録 | signup.html |
+| 新しいパスワード発行 | password-reset.html |
+
 ## テーブル
 ```
 # todoの事をコミットと呼ぶ
