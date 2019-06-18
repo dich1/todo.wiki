@@ -1,10 +1,10 @@
+TODOをグループ単位で管理できるサイト
+
 https://todo-54321.herokuapp.com  
 https://todo-54321.herokuapp.com/mypage  
-https://todo-54321.herokuapp.com/create  
+https://todo-54321.herokuapp.com/create    
 
-TODOをグループ単位で管理できるサイト  
-
-ログイン機能があり複数ユーザーが使える
+ログインするとユーザーが使える
 
 ## 画面
 | 論理名 | 物理名 |
