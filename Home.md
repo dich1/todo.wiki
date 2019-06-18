@@ -1,4 +1,6 @@
-https://todo-54321.herokuapp.com
+https://todo-54321.herokuapp.com  
+https://todo-54321.herokuapp.com/mypage  
+https://todo-54321.herokuapp.com/create  
 
 TODOをグループ単位で管理できるサイト  
 
