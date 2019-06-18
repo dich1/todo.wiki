@@ -1,5 +1,6 @@
 ## テーブル
 ```
+# todoの事をコミットと呼ぶ
 commits
   id int
   content text
@@ -10,6 +11,7 @@ commits
   created timestamp
   modified timestamp
 
+# デフォルトのscaffoldのようなもの
 users
   id                bigint(20) unsigned NO   PRI NULL    auto_increment
   name              varchar(191)        NO       NULL
