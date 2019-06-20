@@ -98,5 +98,5 @@ password_resets
   created_at timestamp    YES      NULL
 
 ```
-- ユーザーに紐付くコミットはcommit_groupsをから紐付くcommitを抽出する
+- ユーザーに紐付くコミットはcommit_groupsから紐付くcommitを抽出する
   - commitだけで管理するとクエリの検索対象が大きくなるため
