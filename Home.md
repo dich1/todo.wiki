@@ -1,8 +1,5 @@
+## 概要
 TODOをグループ単位で管理できるサイト
-
-https://todo-54321.herokuapp.com  
-https://todo-54321.herokuapp.com/mypage  
-https://todo-54321.herokuapp.com/create    
 
 ログインするとユーザーが使える
 
@@ -82,7 +79,6 @@ commit_groups
   user_id
   commit_id
 
-# デフォルトのscaffoldのようなもの
 users
   id                bigint(20) unsigned NO   PRI NULL    auto_increment
   name              varchar(191)        NO       NULL
@@ -97,4 +93,7 @@ password_resets
   email      varchar(191) NO   MUL NULL
   token      varchar(191) NO       NULL
   created_at timestamp    YES      NULL
+
 ```
+- ユーザーに紐付くコミットはcommit_groupsをから紐付くcommitを抽出する
+  - commitだけで管理するとクエリの検索対象が大きくなるため
