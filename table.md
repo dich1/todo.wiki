@@ -6,7 +6,6 @@ commits
   content text
   group_id int
   user_id int
-  limit date
   status int 1
   created timestamp
   modified timestamp
@@ -15,6 +14,7 @@ commit_groups
   id 
   user_id
   commit_id
+  limit date
 
 users
   id                bigint(20) unsigned NO   PRI NULL    auto_increment
