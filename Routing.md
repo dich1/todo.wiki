@@ -5,5 +5,11 @@ Route::post('commits', 'CommitsController@store');
 Route::put('commits/{id}', 'CommitsController@update');
 Route::delete('commits/{id}', 'CommitsController@destroy');
 Route::get('commits', 'CommitsController@index');
-Route::get('messages/create', 'MessagesController@create');
+Route::get('commits/create', 'CommitsController@create');
+Route::get('commits/{id}/edit', 'CommitsController@edit')->name('commits.edit');
+```
+↓
+```
+Route::get('/', 'MessagesController@index');
+Route::resource('commits', 'CommitsController'); 
 ```
