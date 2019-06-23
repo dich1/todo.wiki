@@ -2,19 +2,21 @@
 ```
 # todoの事をコミットと呼ぶ
 commits
-  id int
-  content text
-  group_id int
-  user_id int
-  status int 1
+  id integer
+  user_id integer
+  group_id integer
+  limit date
+  status boolean 1
   created timestamp
   modified timestamp
 
-commit_groups
-  id 
-  user_id
-  commit_id
-  limit date
+commit_detail
+  id integer
+  user_id integer
+  group_id integer
+  content string
+  created timestamp
+  modified timestamp
 
 users
   id                bigint(20) unsigned NO   PRI NULL    auto_increment
