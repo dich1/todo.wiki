@@ -15,6 +15,7 @@ commit_detail
   user_id integer
   group_id integer
   content string
+  priority integer
   created timestamp
   modified timestamp
 
