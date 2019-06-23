@@ -9,8 +9,18 @@ php artisan route:list
 - modelはrailsのようにコマンド実行時にカラム名を指定する訳ではない
 - scaffoldはデフォルトではない
 ```
-php artisan make:migration create_commits_table --create=commits
-# カラム追記
+php artisan make:migration create_commit_groups_table --create=commit_groups
+    public function up()
+    {
+        Schema::create('commit_groups', function (Blueprint $table) {
+            $table->bigIncrements('id');
+            $table->integer('commit_id')->unsigned();
+            $table->integer('user_id')->unsigned();
+            $table->string('content');
+            $table->integer('priority')->unsigned();
+            $table->timestamps();
+        });
+    }
 php artisan migrate
 ```
 - 読み込み直し
