@@ -18,3 +18,8 @@ php artisan make:model Commit
 ```
 php artisan make:controller CommitsController
 ```
+
+## scaffoldコマンド
+```
+php artisan make:scaffold Commit --schema="content:string, group_id:integer:unsigned, user_id:integer:unsigned, status:boolean"
+```
