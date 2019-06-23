@@ -1,0 +1,1 @@
+https://blog.capilano-fw.com/?p=600
