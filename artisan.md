@@ -38,6 +38,7 @@ php artisan make:controller CommitsController
 ```
 
 ### scaffold
+https://econosys-system.com/blog/archives/290
 ```
 php artisan make:scaffold Commit --schema="user_id:integer:unsigned, group_id:integer:unsigned, limit:date, status:boolean:default(false)"
 php artisan make:scaffold CommitGroup --schema="commit_id:integer:unsigned, user_id:integer:unsigned, content:string priority:integer:unsigned"
