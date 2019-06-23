@@ -12,8 +12,8 @@ commits
 
 commit_group
   id integer
+  commit_id integer
   user_id integer
-  group_id integer
   content string
   priority integer
   created timestamp
