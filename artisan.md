@@ -29,5 +29,6 @@ php artisan make:controller CommitsController
 
 ### scaffold
 ```
-php artisan make:scaffold Commit --schema="content:string, group_id:integer:unsigned, user_id:integer:unsigned, status:boolean:default(false), priority:integer:unsigned"
+php artisan make:scaffold Commit --schema="user_id:integer:unsigned, group_id:integer:unsigned, limit:date, status:boolean:default(false)"
+php artisan make:scaffold CommitGroup --schema="commit_id:integer:unsigned, user_id:integer:unsigned, content:string priority:integer:unsigned"
 ```
