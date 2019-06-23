@@ -10,7 +10,7 @@ commits
   created timestamp
   modified timestamp
 
-commit_group
+commit_groups
   id integer
   commit_id integer
   user_id integer
