@@ -13,6 +13,10 @@ php artisan make:migration create_commits_table --create=commits
 # カラム追記
 php artisan migrate
 ```
+- 読み込み直し
+```
+php artisan migrate:fresh
+```
 ## makeコマンド
 ### model
 ```
