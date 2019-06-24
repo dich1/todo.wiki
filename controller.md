@@ -8,13 +8,3 @@
         ]);
     }
 ```
-```
-    public function index()
-    {
-        $commitGroup = CommitGroup::all();
-
-        return view('commitGroup.index', [
-            'commitGroup' => $commitGroup,
-        ]);
-    }
-```
