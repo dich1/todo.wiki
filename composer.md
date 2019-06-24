@@ -1,6 +1,6 @@
-- Crud-d-Scaffold
+- l5scaffold
 - Laravel Collective
 ```
-composer require dog-ears/crud-d-scaffold
+composer require 'laralib/l5scaffold' --dev
 composer require laravelcollective/html "5.7.*"
 ```
