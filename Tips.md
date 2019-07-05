@@ -1,3 +1,4 @@
+# Create系
 ## 1対多のrelationテーブルの多テーブルへの同時登録実装方法
 ### フロー
 - fillable指定
@@ -26,3 +27,5 @@ https://nextat.co.jp/staff/archives/200
 
 ## insert直後のid取得方法
 https://leben.mobi/blog/laravel_lastinsertid/php/
+
+# Read系
