@@ -20,5 +20,5 @@
 
 
 ### 参考URL
-https://laraweb.net/practice/4369/
+https://laraweb.net/practice/4369/  
 https://nextat.co.jp/staff/archives/200
