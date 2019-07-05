@@ -23,3 +23,6 @@
 https://readouble.com/laravel/5.7/ja/eloquent-relationships.html#the-save-method
 https://laraweb.net/practice/4369/  
 https://nextat.co.jp/staff/archives/200
+
+## insert直後のid取得方法
+https://leben.mobi/blog/laravel_lastinsertid/php/
