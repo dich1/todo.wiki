@@ -1,3 +1,8 @@
+## CLIモードコマンド
+```
+php artisan tinker
+```
+
 ## routing確認コマンド
 ```
 php artisan route:list
