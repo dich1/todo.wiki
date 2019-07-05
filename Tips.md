@@ -1,3 +1,6 @@
+# relation系
+https://moripro.net/laravel-hasmany-belongsto/
+
 # Create系
 ## 1対多のrelationテーブルの多テーブルへの同時登録実装方法
 ### フロー
