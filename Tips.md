@@ -1,7 +1,6 @@
 # relation系
 https://moripro.net/laravel-hasmany-belongsto/  
 https://laraweb.net/knowledge/3387/
-https://laravel10.wordpress.com/2015/03/27/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AElaravel-5-31-relationships/
 
 # Create系
 ## 1対多のrelationテーブルの多テーブルへの同時登録実装方法
@@ -34,3 +33,6 @@ https://nextat.co.jp/staff/archives/200
 https://leben.mobi/blog/laravel_lastinsertid/php/
 
 # Read系
+# Update系
+# Delete系
+https://laravel10.wordpress.com/2015/03/27/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AElaravel-5-31-relationships/
