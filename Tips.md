@@ -1,5 +1,6 @@
 # relation系
 https://moripro.net/laravel-hasmany-belongsto/
+https://laraweb.net/knowledge/3387/
 
 # Create系
 ## 1対多のrelationテーブルの多テーブルへの同時登録実装方法
