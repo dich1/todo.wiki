@@ -6,8 +6,13 @@ touch resouces/views/messages/create.blade.php
 touch resouces/views/messages/edit.blade.php
 ```
 
-- 継承
+### ディレクティブ
+- セクションタグ
+  - @section
+- セクションの内容
   - @yield
+- 継承
+  - @extends
 - 分割
   - @include
 
