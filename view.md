@@ -1,3 +1,6 @@
+## リファレンス
+https://readouble.com/laravel/5.8/ja/blade.html
+
 - viewは手動で追加する必要がある
 ```
 touch resouces/views/messages/index.blade.php
