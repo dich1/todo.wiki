@@ -7,7 +7,7 @@ touch resouces/views/messages/edit.blade.php
 ```
 
 ### ディレクティブ
-- セクションタグ
+- セクション
   - @section
 - セクションの内容
   - @yield
