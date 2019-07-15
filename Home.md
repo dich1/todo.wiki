@@ -40,7 +40,7 @@ https://todo-54321.herokuapp.com
 - [x] コミット
   - [x] 取得 4h
   - [x] 登録 4h
-  - [ ] 編集 4h
+  - [x] 編集 4h
   - [x] 削除 4h
 - [x] パスワードリセット
   - [x] メール送信
@@ -51,7 +51,7 @@ https://todo-54321.herokuapp.com
 - [ ] トップ single.html 3h
 - [ ] マイページ mypage.html 5h
 - [ ] 編集 edit.html 3h
-- [ ] ログイン login.html 3h
+- [x] ログイン login.html 3h
 - [ ] 新しいパスワード発行完了 password-reset-complete.html 1h
 - [ ] 登録が完了 signup-complete.html 1h
 - [ ] 新規登録確認 signup-confirmation.html 1h
