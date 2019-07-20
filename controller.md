@@ -1,3 +1,4 @@
+## return
 ```
     public function index()
     {
@@ -8,3 +9,6 @@
         ]);
     }
 ```
+
+## redirect
+https://blog.capilano-fw.com/?p=566
