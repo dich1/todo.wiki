@@ -53,3 +53,6 @@ To https://git.heroku.com/todo-54321.git
 error: failed to push some refs to 'https://git.heroku.com/todo-54321.git'
 ```
 https://teratail.com/questions/152878
+
+## styleが反映されない
+https://qiita.com/gatapon/items/024a96dc8c3bf52a9552
