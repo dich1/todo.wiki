@@ -52,3 +52,4 @@ To https://git.heroku.com/todo-54321.git
  ! [remote rejected] 8d0d3a5981ef877859335e4caf992c8b1678da56 -> master (pre-receive hook declined)
 error: failed to push some refs to 'https://git.heroku.com/todo-54321.git'
 ```
+https://teratail.com/questions/152878
