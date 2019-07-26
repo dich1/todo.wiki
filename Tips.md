@@ -34,5 +34,7 @@ https://leben.mobi/blog/laravel_lastinsertid/php/
 
 # Read系
 # Update系
+https://awesome-linus.com/2019/07/03/laravel-upsert/
+
 # Delete系
 https://laravel10.wordpress.com/2015/03/27/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AElaravel-5-31-relationships/
