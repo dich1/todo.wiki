@@ -8,7 +8,14 @@ heroku config:set MAIL_USERNAME=$(heroku config:get SENDGRID_USERNAME)
 heroku config:set MAIL_PASSWORD=$(heroku config:get SENDGRID_PASSWORD)
 ```
 
-## 文言変更
+## 新規登録メール文言変更
+https://it-kunip.site/php/verify-email/
+
+```
+php artisan make:notification CustomVerifyEmail
+```
+
+## パスワードリセットメール文言変更
 https://www.ravness.com/2018/07/laravelmail/
 https://note.mu/koushikagawa/n/n857ae116f244
 https://it-kunip.site/php/reset-password/
