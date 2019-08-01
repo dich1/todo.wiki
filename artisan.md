@@ -39,7 +39,7 @@ php artisan make:model Commit
 ```
 ### controller
 ```
-php artisan make:controller CommitsController
+php artisan make:controller CommitController
 ```
 
 ### scaffold
