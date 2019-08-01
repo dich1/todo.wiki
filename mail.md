@@ -14,8 +14,10 @@ https://note.mu/koushikagawa/n/n857ae116f244
 https://it-kunip.site/php/reset-password/
 https://qiita.com/usaginooheso/items/9d61361d449a521a5854
 
+```
 php artisan make:notification CustomResetPassword
 php artisan vendor:publish --tag=laravel-notifications
+```
 
 テスト用
 ```
