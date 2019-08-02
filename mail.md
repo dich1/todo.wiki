@@ -15,6 +15,14 @@ https://it-kunip.site/php/verify-email/
 php artisan make:notification CustomVerifyEmail
 ```
 
+テスト用
+```
+Route::get('new-mail', function () {
+    return (new App\Notifications\CustomVerifyEmail())
+                ->toMail('宛先');
+});
+```
+
 ## パスワードリセットメール文言変更
 https://www.ravness.com/2018/07/laravelmail/
 https://note.mu/koushikagawa/n/n857ae116f244
