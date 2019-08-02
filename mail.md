@@ -9,6 +9,7 @@ heroku config:set MAIL_PASSWORD=$(heroku config:get SENDGRID_PASSWORD)
 ```
 
 ## 新規登録メール文言変更
+https://qol-kk.com/wp2/blog/2019/01/18/post-1048/
 https://it-kunip.site/php/verify-email/
 
 ```
