@@ -48,23 +48,19 @@ https://todo-54321.herokuapp.com
 
 ## デザイン当て
 - [x] 新規作成 create.html 3h
-- [ ] トップ single.html 3h
-- [ ] マイページ mypage.html 5h
-- [ ] 編集 edit.html 3h
+- [x] トップ single.html 3h
+- [x] マイページ mypage.html 5h
+- [x] 編集 edit.html 3h
 - [x] ログイン login.html 3h
-- [ ] 新しいパスワード発行完了 password-reset-complete.html 1h
-- [ ] 登録が完了 signup-complete.html 1h
-- [ ] 新規登録確認 signup-confirmation.html 1h
-- [ ] 新規登録 signup.html 1h
-- [ ] 新しいパスワード発行 password-reset.html 1h
+- [x] 新規登録 signup.html 1h
+- [x] 新しいパスワード発行 password-reset.html 1h
 
 ## スケジュール
 - [x] 7/6 機能調整コミット取得
 - [x] 7/7 機能調整コミット登録
 - [x] 7/15 機能調整コミット削除・編集
-- [-] 7/19 デザイン当て新規作成・トップ
-- [-] 7/20 デザイン当てログイン・新規登録・新しいパスワード発行完了・登録が完了
-- [-] 7/21 デザイン当てマイページ・編集
-- [-] 7/25 デザイン当て新規登録確認・新しいパスワード発行
-- [ ] 7/26 リリース整備(デプロイ失敗の解消)
-- [ ] 7/27 リリース
+- [x] 7/19 デザイン当て新規作成・トップ
+- [x] 7/20 デザイン当てログイン・新規登録
+- [x] 7/21 デザイン当てマイページ・編集
+- [x] 7/25 デザイン当て新規登録・新しいパスワード発行
+- [x] 7/26 リリース整備
