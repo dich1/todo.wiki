@@ -1,3 +1,7 @@
+## htmlspecialchars() expects parameter 1 to be string, array given
+https://qiita.com/kuhblume/items/37aa2981de6d36d4d3d7
+
+##
 https://blog.capilano-fw.com/?p=600
 http://w.builwing.info/2015/06/05/laravel5%E3%81%AE%E3%82%A8%E3%83%A9%E3%83%BC%E5%AF%BE%E7%AD%96/
 
