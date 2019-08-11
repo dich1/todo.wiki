@@ -42,6 +42,11 @@ php artisan make:model Commit
 php artisan make:controller CommitController
 ```
 
+### request
+```
+php artisan make:request CommitRequest
+```
+
 ### scaffold
 https://econosys-system.com/blog/archives/290
 ```
