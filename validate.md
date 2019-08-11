@@ -1,0 +1,1 @@
+https://readouble.com/laravel/5.8/ja/validation.html#rule-accepted
