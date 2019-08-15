@@ -41,3 +41,13 @@ https://laravel10.wordpress.com/2015/03/27/%E5%88%9D%E3%82%81%E3%81%A6%E3%81%AEl
 
 # Heroku系
 https://casualdevelopers.com/tech-tips/how-to-make-both-staging-and-production-environments-and-deploy-to-both/
+
+## db接続
+```
+heroku config | grep CLEARDB_DATABASE_URL
+
+CLEARDB_DATABASE_URL:         mysql:/AAAAAAAAAAAAA:BBBBBBBBB@us-cdbr-east-05.cleardb.net/heroku_CCCCCCCCCCC?reconnect=true
+
+mysql -u  AAAAAAAAAAAAA -pBBBBBBBBB -h us-cdbr-east-05.cleardb.net heroku_CCCCCCCCCCC
+```
+http://j-caw.co.jp/blog/?p=1276
