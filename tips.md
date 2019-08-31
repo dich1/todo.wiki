@@ -56,8 +56,22 @@ http://j-caw.co.jp/blog/?p=1276
 ## 独自ドメイン設定
 https://qiita.com/kenjikatooo/items/07c3d911210a4ca96781
 https://qiita.com/kenjikatooo/items/279da72adddc2904179e
+https://qiita.com/ozin/items/62bc7ef1dd3c827177fb
 ```
 heroku domains:add www.commmmit.site
 heroku domains:wait www.commmmit.site
 heroku addons:create pointdns:developer
+```
+```
+$ heroku domains:add www.commmmit.site
+Adding www.commmmit.site to ⬢ todo-54321... done
+ ▸    Configure your app's DNS provider to point to the DNS Target philosophical-maiasaura-aop6psdn7pptzu0cuqf0y9gi.herokudns.com.
+ ▸    For help, see https://devcenter.heroku.com/articles/custom-domains
+
+The domain www.commmmit.site has been enqueued for addition
+ ▸    Run heroku domains:wait 'www.commmmit.site' to wait for completion
+```
+```
+$ heroku domains:wait www.commmmit.site
+Waiting for www.commmmit.site... done
 ```
