@@ -52,3 +52,12 @@ CLEARDB_DATABASE_URL: mysql://bef4ee7a2245b4:30f9876b@us-cdbr-iron-east-02.clear
 mysql -u  bef4ee7a2245b4 -p30f9876b -h us-cdbr-iron-east-02.cleardb.net heroku_e2100ec90a0c040
 ```
 http://j-caw.co.jp/blog/?p=1276
+
+## 独自ドメイン設定
+https://qiita.com/kenjikatooo/items/07c3d911210a4ca96781
+https://qiita.com/kenjikatooo/items/279da72adddc2904179e
+```
+heroku domains:add www.commmmit.site
+heroku domains:wait www.commmmit.site
+heroku addons:create pointdns:developer
+```
