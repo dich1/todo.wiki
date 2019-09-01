@@ -57,10 +57,12 @@ http://j-caw.co.jp/blog/?p=1276
 https://qiita.com/kenjikatooo/items/07c3d911210a4ca96781
 https://qiita.com/kenjikatooo/items/279da72adddc2904179e
 https://qiita.com/ozin/items/62bc7ef1dd3c827177fb
+https://qiita.com/matcham/items/c0dbe7310f8d4d1dfa00
 ```
 heroku domains:add www.commmmit.site
 heroku domains:wait www.commmmit.site
 heroku addons:create pointdns:developer
+heroku domains:add commmmit.site
 ```
 ```
 $ heroku domains:add www.commmmit.site
