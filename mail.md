@@ -8,6 +8,9 @@ heroku config:set MAIL_USERNAME=$(heroku config:get SENDGRID_USERNAME)
 heroku config:set MAIL_PASSWORD=$(heroku config:get SENDGRID_PASSWORD)
 ```
 
+## メールのローカル環境構築
+https://www.nyamucoro.com/entry/2018/09/24/232338
+
 ## 新規登録メール認証
 https://qiita.com/sola-msr/items/1c1b51d7c90db395a85d
 
