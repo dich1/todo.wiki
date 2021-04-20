@@ -49,7 +49,6 @@ heroku config | grep CLEARDB_DATABASE_URL
 CLEARDB_DATABASE_URL:         mysql:/AAAAAAAAAAAAA:BBBBBBBBB@us-cdbr-east-05.cleardb.net/heroku_CCCCCCCCCCC?reconnect=true
 CLEARDB_DATABASE_URL: mysql://bef4ee7a2245b4:30f9876b@us-cdbr-iron-east-02.cleardb.net/heroku_e2100ec90a0c040?reconnect=true
 
-mysql -u  bef4ee7a2245b4 -p30f9876b -h us-cdbr-iron-east-02.cleardb.net heroku_e2100ec90a0c040
 ```
 http://j-caw.co.jp/blog/?p=1276
 
